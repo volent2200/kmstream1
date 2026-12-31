@@ -7,12 +7,12 @@ plugins {
 
 android {
     namespace = "com.kmmovies.stream"
-    compileSdk = 35
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.kmmovies.stream"
         minSdk = 33
-        targetSdk = 35
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
     }
